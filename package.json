@@ -8,15 +8,18 @@
     "clean": "rimraf dist",
     "prestart": "npm run clean && npm run build",
     "start": "func start",
-    "test": "echo \"No tests yet...\""
+    "test": "jest"
   },
   "dependencies": {
     "@azure/functions": "^4.0.0",
     "supports-color": "^10.1.0"
   },
   "devDependencies": {
+    "@types/jest": "^30.0.0",
     "@types/node": "^20.x",
+    "jest": "^30.0.5",
     "rimraf": "^5.0.0",
+    "ts-jest": "^29.4.1",
     "typescript": "^5.9.2"
   },
   "main": "dist/src/{index.js,functions/*.js}"
